@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>RESUME RESULTS</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/results.css') }}" />
+</head>
+<body>
+    <div class="container">
+        <h2>RESUME SCREENING RESULTS</h2>
+        
+        {% with messages = get_flashed_messages() %}
+            {% if messages %}
+                {% for message in messages %}
+                    <div class="alert">{{ message }}</div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+
+        <div class="box">
+            <table id="result-card">
+                <thead>
+                    <tr id="headings">
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Phone</th>
+                        <th>Resume Match Score</th>
+                        <th>Experience (years)</th>
+                        <th>Skills</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% if resumes %}
+                        {% for resume in resumes %}
+                            <tr>
+                                <td>{{ resume.name if resume.name else 'Name Not Found' }}</td>
+                                <td>{{ resume.email if resume.email else 'Email Not Found' }}</td>
+                                <td>{{ resume.phone if resume.phone else 'Phone Not Found' }}</td>
+                                <td>{{ (resume.final_score * 100) | round(2) }}%</td>
+                                <td>{{ resume.experience if resume.experience is not none else 'N/A' }}</td>
+                                <td>
+                                    {% if resume.skills %}
+                                        {% if resume.skill_score == 0 %}
+                                            <span class="no-skills">Skills not matched</span>
+                                        {% else %}
+                                            {% for skill in resume.skills %}
+                                                <span class="skill-tag">{{ skill }}</span>
+                                            {% endfor %}
+                                        {% endif %}
+                                    {% else %}
+                                        <span class="no-skills">Skills not matched</span>
+                                    {% endif %}
+                                </td>
+                            </tr>
+                        {% endfor %}
+                    {% else %}
+                        <tr>
+                            <td colspan="6" class="no-results">No resumes matched the criteria.</td>
+                        </tr>
+                    {% endif %}
+                </tbody>
+            </table>
+        </div>
+
+        <div class="export-buttons">
+            <form method="POST" action="{{ url_for('export_excel') }}">
+                <button type="submit" id="download-excel">Download Excel</button>
+            </form>
+            <form method="POST" action="{{ url_for('export_pdf') }}">
+                <button type="submit" id="download-pdf">Download PDF</button>
+            </form>
+        </div>
+
+        <div class="nav-back">
+            <a href="{{ url_for('upload_page') }}">← Return to Main Page</a>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/result.js') }}"></script>
+</body>
+</html>

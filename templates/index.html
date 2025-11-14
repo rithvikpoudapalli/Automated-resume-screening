@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Resume Screening</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/index.css') }}" />
+</head>
+<body>
+    <div class="container">
+        <h2>Automated Resume Screening</h2>
+
+        {% with messages = get_flashed_messages() %}
+            {% if messages %}
+                {% for message in messages %}
+                    <div class="alert">{{ message }}</div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+
+        <form class="resume-form" method="POST" enctype="multipart/form-data" action="{{ url_for('upload_page') }}">
+            <div class="form-group">
+                <label for="resumes">Upload Resumes (PDF/DOCX)</label>
+                <input type="file" id="resumes" name="resumes" multiple accept=".pdf,.docx" required />
+                <small class="helper-text">You can upload 1 to 20 resumes for shortlisting. Each file should be less than 5MB.</small>
+            </div>
+
+            <div class="form-group">
+                <label for="job_title">Job Title</label>
+                <input type="text" id="job_title" name="job_title" placeholder="e.g. Software Engineer" required />
+            </div>
+
+            <div class="form-group">
+                <label for="job_skills">Required Skills (comma separated)</label>
+                <input type="text" id="job_skills" name="job_skills" placeholder="e.g. Python, SQL, Communication" required />
+            </div>
+
+            <div class="form-group">
+                <label for="experience">Minimum Experience (years)</label>
+                <input type="number" id="experience" name="experience" min="0" max="40" placeholder="0" />
+            </div>
+
+            <div class="form-group checkbox">
+                <input type="checkbox" id="duplicate_check" name="duplicate_check" />
+                <label for="duplicate_check">Check for Duplicates</label>
+            </div>
+
+            <div class="form-group radio-group">
+                <label>Export Format:</label>
+                <div>
+                    <input type="radio" id="excel" name="export_format" value="excel" required />
+                    <label for="excel">Excel</label>
+                </div>
+                <div>
+                    <input type="radio" id="pdf" name="export_format" value="pdf" required />
+                    <label for="pdf">PDF</label>
+                </div>
+            </div>
+
+            <div class="form-group buttons">
+                <button type="submit" class="submit">Process Resumes</button>
+                <button type="reset" class="reset">Clear Form</button>
+            </div>
+        </form>
+    </div>
+    <script src="{{ url_for('static', filename='js/index.js') }}"></script>
+</body>
+</html>

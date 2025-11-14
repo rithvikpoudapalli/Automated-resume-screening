@@ -1,0 +1,185 @@
+2025-05-23 10:33:10,798 - INFO - Use pytorch device_name: cpu
+2025-05-23 10:33:10,799 - INFO - Load pretrained SentenceTransformer: bert-base-nli-mean-tokens
+2025-05-23 10:33:17,696 - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-05-23 10:37:03,227 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-23 10:37:03,227 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-23 10:37:03,267 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-23 10:37:23,889 - INFO - Use pytorch device_name: cpu
+2025-05-23 10:37:23,889 - INFO - Load pretrained SentenceTransformer: bert-base-nli-mean-tokens
+2025-05-23 10:37:31,463 - WARNING -  * Debugger is active!
+2025-05-23 10:37:31,469 - INFO -  * Debugger PIN: 942-029-675
+2025-05-23 10:41:26,512 - INFO - Use pytorch device_name: cpu
+2025-05-23 10:41:26,512 - INFO - Load pretrained SentenceTransformer: bert-base-nli-mean-tokens
+2025-05-23 10:41:33,663 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-23 10:41:33,663 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-23 10:41:33,668 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-23 10:41:45,973 - INFO - Use pytorch device_name: cpu
+2025-05-23 10:41:45,973 - INFO - Load pretrained SentenceTransformer: bert-base-nli-mean-tokens
+2025-05-23 10:41:56,067 - WARNING -  * Debugger is active!
+2025-05-23 10:41:56,074 - INFO -  * Debugger PIN: 942-029-675
+2025-05-23 10:46:17,848 - INFO - Use pytorch device_name: cpu
+2025-05-23 10:46:17,848 - INFO - Load pretrained SentenceTransformer: bert-base-nli-mean-tokens
+2025-05-23 10:46:24,296 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-23 10:46:24,296 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-23 10:46:24,313 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-23 10:46:33,537 - INFO - Use pytorch device_name: cpu
+2025-05-23 10:46:33,537 - INFO - Load pretrained SentenceTransformer: bert-base-nli-mean-tokens
+2025-05-23 10:46:39,698 - WARNING -  * Debugger is active!
+2025-05-23 10:46:39,702 - INFO -  * Debugger PIN: 942-029-675
+2025-05-23 10:51:18,634 - INFO -  * Detected change in 'c:\\Users\\Rithvik\\Desktop\\RESUME SCREEN\\app.py', reloading
+2025-05-23 10:51:18,644 - INFO -  * Detected change in 'c:\\Users\\Rithvik\\Desktop\\RESUME SCREEN\\app.py', reloading
+2025-05-23 10:51:21,881 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-23 10:52:10,889 - INFO - Use pytorch device_name: cpu
+2025-05-23 10:52:10,890 - INFO - Load pretrained SentenceTransformer: bert-base-nli-mean-tokens
+2025-05-23 10:52:18,054 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.186.38:5000
+2025-05-23 10:52:18,055 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-23 10:52:18,088 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-23 10:52:37,545 - INFO - Use pytorch device_name: cpu
+2025-05-23 10:52:37,545 - INFO - Load pretrained SentenceTransformer: bert-base-nli-mean-tokens
+2025-05-23 10:52:43,482 - WARNING -  * Debugger is active!
+2025-05-23 10:52:43,490 - INFO -  * Debugger PIN: 942-029-675
+2025-05-23 10:54:00,732 - INFO - Use pytorch device_name: cpu
+2025-05-23 10:54:00,733 - INFO - Load pretrained SentenceTransformer: bert-base-nli-mean-tokens
+2025-05-23 10:54:06,847 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.186.38:5000
+2025-05-23 10:54:06,848 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-23 10:54:06,869 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-23 10:54:21,266 - INFO - Use pytorch device_name: cpu
+2025-05-23 10:54:21,266 - INFO - Load pretrained SentenceTransformer: bert-base-nli-mean-tokens
+2025-05-23 10:54:27,550 - WARNING -  * Debugger is active!
+2025-05-23 10:54:27,554 - INFO -  * Debugger PIN: 942-029-675
+2025-05-23 10:57:13,829 - INFO - Use pytorch device_name: cpu
+2025-05-23 10:57:13,829 - INFO - Load pretrained SentenceTransformer: bert-base-nli-mean-tokens
+2025-05-23 10:57:56,287 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.186.38:5000
+2025-05-23 10:57:56,287 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-23 10:57:56,318 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-23 10:58:25,786 - INFO - Use pytorch device_name: cpu
+2025-05-23 10:58:25,786 - INFO - Load pretrained SentenceTransformer: bert-base-nli-mean-tokens
+2025-05-23 10:58:36,874 - WARNING -  * Debugger is active!
+2025-05-23 10:58:36,916 - INFO -  * Debugger PIN: 139-058-333
+2025-05-23 11:00:12,126 - INFO - Use pytorch device_name: cpu
+2025-05-23 11:00:12,126 - INFO - Load pretrained SentenceTransformer: bert-base-nli-mean-tokens
+2025-05-23 11:00:29,110 - INFO - Use pytorch device_name: cpu
+2025-05-23 11:00:29,110 - INFO - Load pretrained SentenceTransformer: bert-base-nli-mean-tokens
+2025-05-23 11:00:36,353 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5050
+ * Running on http://192.168.186.38:5050
+2025-05-23 11:00:36,353 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-23 11:00:36,366 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-23 11:00:44,411 - INFO - Use pytorch device_name: cpu
+2025-05-23 11:00:44,411 - INFO - Load pretrained SentenceTransformer: bert-base-nli-mean-tokens
+2025-05-23 11:00:52,526 - WARNING -  * Debugger is active!
+2025-05-23 11:00:52,526 - INFO -  * Debugger PIN: 139-058-333
+2025-05-23 11:03:04,260 - INFO - Use pytorch device_name: cpu
+2025-05-23 11:03:04,260 - INFO - Load pretrained SentenceTransformer: bert-base-nli-mean-tokens
+2025-05-23 11:03:10,018 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5050
+2025-05-23 11:03:10,018 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-23 11:03:10,036 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-23 11:03:19,049 - INFO - Use pytorch device_name: cpu
+2025-05-23 11:03:19,049 - INFO - Load pretrained SentenceTransformer: bert-base-nli-mean-tokens
+2025-05-23 11:03:24,853 - WARNING -  * Debugger is active!
+2025-05-23 11:03:24,857 - INFO -  * Debugger PIN: 139-058-333
+2025-05-23 11:03:31,039 - INFO -  * Detected change in 'C:\\Users\\Rithvik\\Desktop\\RESUME SCREEN\\app.py', reloading
+2025-05-23 11:03:31,043 - INFO -  * Detected change in 'C:\\Users\\Rithvik\\Desktop\\RESUME SCREEN\\app.py', reloading
+2025-05-23 11:03:33,030 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-23 11:03:43,198 - INFO - Use pytorch device_name: cpu
+2025-05-23 11:03:43,198 - INFO - Load pretrained SentenceTransformer: bert-base-nli-mean-tokens
+2025-05-23 11:03:49,861 - WARNING -  * Debugger is active!
+2025-05-23 11:03:49,864 - INFO -  * Debugger PIN: 139-058-333
+2025-05-23 11:05:35,749 - INFO - Use pytorch device_name: cpu
+2025-05-23 11:05:35,749 - INFO - Load pretrained SentenceTransformer: bert-base-nli-mean-tokens
+2025-05-23 11:05:40,986 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-23 11:05:40,986 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-23 11:05:41,003 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-23 11:05:49,705 - INFO - Use pytorch device_name: cpu
+2025-05-23 11:05:49,705 - INFO - Load pretrained SentenceTransformer: bert-base-nli-mean-tokens
+2025-05-23 11:05:55,119 - WARNING -  * Debugger is active!
+2025-05-23 11:05:55,119 - INFO -  * Debugger PIN: 139-058-333
+2025-05-23 11:15:05,922 - INFO - Use pytorch device_name: cpu
+2025-05-23 11:15:05,922 - INFO - Load pretrained SentenceTransformer: bert-base-nli-mean-tokens
+2025-05-23 11:15:16,103 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-23 11:15:16,103 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-23 11:15:16,136 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-23 11:15:27,068 - INFO - Use pytorch device_name: cpu
+2025-05-23 11:15:27,068 - INFO - Load pretrained SentenceTransformer: bert-base-nli-mean-tokens
+2025-05-23 11:15:35,535 - WARNING -  * Debugger is active!
+2025-05-23 11:15:35,546 - INFO -  * Debugger PIN: 139-058-333
+2025-05-23 11:16:06,665 - INFO -  * Detected change in 'C:\\Users\\Rithvik\\Desktop\\RESUME SCREEN\\app.py', reloading
+2025-05-23 11:16:06,677 - INFO -  * Detected change in 'C:\\Users\\Rithvik\\Desktop\\RESUME SCREEN\\app.py', reloading
+2025-05-23 11:16:06,684 - INFO -  * Detected change in 'C:\\Users\\Rithvik\\Desktop\\RESUME SCREEN\\app.py', reloading
+2025-05-23 11:16:08,523 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-23 11:16:37,836 - INFO - Use pytorch device_name: cpu
+2025-05-23 11:16:37,836 - INFO - Load pretrained SentenceTransformer: bert-base-nli-mean-tokens
+2025-05-23 11:16:46,409 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-23 11:16:46,409 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-23 11:16:46,445 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-23 11:16:57,731 - INFO - Use pytorch device_name: cpu
+2025-05-23 11:16:57,735 - INFO - Load pretrained SentenceTransformer: bert-base-nli-mean-tokens
+2025-05-23 11:18:45,183 - INFO - Use pytorch device_name: cpu
+2025-05-23 11:18:45,183 - INFO - Load pretrained SentenceTransformer: bert-base-nli-mean-tokens
+2025-05-23 11:18:53,699 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-23 11:18:53,699 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-23 11:18:53,741 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-23 11:19:04,005 - INFO - Use pytorch device_name: cpu
+2025-05-23 11:19:04,005 - INFO - Load pretrained SentenceTransformer: bert-base-nli-mean-tokens
+2025-05-23 11:19:11,599 - WARNING -  * Debugger is active!
+2025-05-23 11:19:11,606 - INFO -  * Debugger PIN: 139-058-333
+2025-05-23 11:20:24,229 - INFO - Use pytorch device_name: cpu
+2025-05-23 11:20:24,229 - INFO - Load pretrained SentenceTransformer: bert-base-nli-mean-tokens
+2025-05-23 11:20:32,554 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-23 11:20:32,554 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-23 11:20:32,615 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-23 11:20:43,908 - INFO - Use pytorch device_name: cpu
+2025-05-23 11:20:43,908 - INFO - Load pretrained SentenceTransformer: bert-base-nli-mean-tokens
+2025-05-23 11:21:20,537 - INFO - Use pytorch device_name: cpu
+2025-05-23 11:21:20,537 - INFO - Load pretrained SentenceTransformer: bert-base-nli-mean-tokens
+2025-05-23 11:21:29,153 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-23 11:21:29,153 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-23 11:21:29,180 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-23 11:21:40,734 - INFO - Use pytorch device_name: cpu
+2025-05-23 11:21:40,734 - INFO - Load pretrained SentenceTransformer: bert-base-nli-mean-tokens
+2025-05-23 11:26:21,251 - INFO - Use pytorch device_name: cpu
+2025-05-23 11:26:21,251 - INFO - Load pretrained SentenceTransformer: bert-base-nli-mean-tokens
+2025-05-23 11:26:28,704 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-23 11:26:28,705 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-23 11:26:28,740 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-23 11:26:38,983 - INFO - Use pytorch device_name: cpu
+2025-05-23 11:26:38,983 - INFO - Load pretrained SentenceTransformer: bert-base-nli-mean-tokens
+2025-05-23 11:26:46,591 - WARNING -  * Debugger is active!
+2025-05-23 11:26:46,600 - INFO -  * Debugger PIN: 139-058-333
+2025-05-23 11:28:19,116 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-23 11:28:19,116 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-23 11:28:19,139 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-23 11:28:19,874 - WARNING -  * Debugger is active!
+2025-05-23 11:28:19,880 - INFO -  * Debugger PIN: 139-058-333
+2025-05-23 11:31:31,932 - INFO - Use pytorch device_name: cpu
+2025-05-23 11:31:31,932 - INFO - Load pretrained SentenceTransformer: bert-base-nli-mean-tokens
+2025-05-23 11:31:41,126 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-23 11:31:41,129 - INFO - [33mPress CTRL+C to quit[0m
+2025-05-23 11:31:41,155 - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-23 11:31:51,390 - INFO - Use pytorch device_name: cpu
+2025-05-23 11:31:51,390 - INFO - Load pretrained SentenceTransformer: bert-base-nli-mean-tokens
+2025-05-23 11:31:58,750 - WARNING -  * Debugger is active!
+2025-05-23 11:31:58,753 - INFO -  * Debugger PIN: 139-058-333

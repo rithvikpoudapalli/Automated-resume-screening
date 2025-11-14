@@ -1,0 +1,11 @@
+Flask==3.0.2
+PyMuPDF==1.23.26
+docx2txt==0.8
+scikit-learn==1.4.1.post1
+numpy==1.26.4
+sentence-transformers==2.5.1
+pandas==2.2.0
+reportlab==4.0.9
+xlsxwriter==3.2.0
+python-docx==1.1.0
+PyPDF2==3.0.1 
